@@ -42,6 +42,7 @@
             // 
             // palMain
             // 
+            this.palMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
             this.palMain.Controls.Add(this.btn8);
             this.palMain.Controls.Add(this.btn7);
             this.palMain.Controls.Add(this.btn6);
@@ -53,101 +54,118 @@
             this.palMain.Dock = System.Windows.Forms.DockStyle.Fill;
             this.palMain.Location = new System.Drawing.Point(0, 0);
             this.palMain.Name = "palMain";
-            this.palMain.Size = new System.Drawing.Size(674, 158);
+            this.palMain.Size = new System.Drawing.Size(666, 157);
             this.palMain.TabIndex = 0;
             // 
             // btn1
             // 
             this.btn1.AutoSize = true;
+            this.btn1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn1.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.btn1.Location = new System.Drawing.Point(12, 11);
             this.btn1.Name = "btn1";
             this.btn1.Size = new System.Drawing.Size(75, 135);
             this.btn1.TabIndex = 0;
             this.btn1.Text = "Do";
-            this.btn1.UseVisualStyleBackColor = true;
+            this.btn1.UseVisualStyleBackColor = false;
             this.btn1.Click += new System.EventHandler(this.btn1_Click);
             // 
             // btn2
             // 
             this.btn2.AutoSize = true;
-            this.btn2.Location = new System.Drawing.Point(93, 12);
+            this.btn2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn2.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn2.Location = new System.Drawing.Point(93, 11);
             this.btn2.Name = "btn2";
             this.btn2.Size = new System.Drawing.Size(75, 135);
             this.btn2.TabIndex = 1;
             this.btn2.Text = "Re";
-            this.btn2.UseVisualStyleBackColor = true;
+            this.btn2.UseVisualStyleBackColor = false;
             // 
             // btn3
             // 
             this.btn3.AutoSize = true;
-            this.btn3.Location = new System.Drawing.Point(174, 12);
+            this.btn3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn3.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn3.Location = new System.Drawing.Point(174, 11);
             this.btn3.Name = "btn3";
             this.btn3.Size = new System.Drawing.Size(75, 135);
             this.btn3.TabIndex = 2;
             this.btn3.Text = "Mi";
-            this.btn3.UseVisualStyleBackColor = true;
+            this.btn3.UseVisualStyleBackColor = false;
             // 
             // btn4
             // 
             this.btn4.AutoSize = true;
-            this.btn4.Location = new System.Drawing.Point(255, 12);
+            this.btn4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn4.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn4.Location = new System.Drawing.Point(255, 11);
             this.btn4.Name = "btn4";
             this.btn4.Size = new System.Drawing.Size(75, 135);
             this.btn4.TabIndex = 3;
             this.btn4.Text = "Fa";
-            this.btn4.UseVisualStyleBackColor = true;
+            this.btn4.UseVisualStyleBackColor = false;
             // 
             // btn5
             // 
             this.btn5.AutoSize = true;
-            this.btn5.Location = new System.Drawing.Point(336, 12);
+            this.btn5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn5.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn5.Location = new System.Drawing.Point(336, 11);
             this.btn5.Name = "btn5";
             this.btn5.Size = new System.Drawing.Size(75, 135);
             this.btn5.TabIndex = 4;
             this.btn5.Text = "Sol";
-            this.btn5.UseVisualStyleBackColor = true;
+            this.btn5.UseVisualStyleBackColor = false;
             // 
             // btn6
             // 
             this.btn6.AutoSize = true;
-            this.btn6.Location = new System.Drawing.Point(417, 12);
+            this.btn6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn6.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn6.Location = new System.Drawing.Point(417, 11);
             this.btn6.Name = "btn6";
             this.btn6.Size = new System.Drawing.Size(75, 135);
             this.btn6.TabIndex = 5;
             this.btn6.Text = "La";
-            this.btn6.UseVisualStyleBackColor = true;
+            this.btn6.UseVisualStyleBackColor = false;
             // 
             // btn7
             // 
             this.btn7.AutoSize = true;
-            this.btn7.Location = new System.Drawing.Point(498, 12);
+            this.btn7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn7.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn7.Location = new System.Drawing.Point(498, 11);
             this.btn7.Name = "btn7";
             this.btn7.Size = new System.Drawing.Size(75, 135);
             this.btn7.TabIndex = 6;
             this.btn7.Text = "Si";
-            this.btn7.UseVisualStyleBackColor = true;
+            this.btn7.UseVisualStyleBackColor = false;
             // 
             // btn8
             // 
             this.btn8.AutoSize = true;
-            this.btn8.Font = new System.Drawing.Font("新細明體", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.btn8.Font = new System.Drawing.Font("微軟正黑體", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.btn8.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.btn8.Location = new System.Drawing.Point(579, 12);
+            this.btn8.Location = new System.Drawing.Point(579, 11);
             this.btn8.Name = "btn8";
             this.btn8.Size = new System.Drawing.Size(75, 135);
             this.btn8.TabIndex = 7;
             this.btn8.Text = "Do";
-            this.btn8.UseVisualStyleBackColor = true;
+            this.btn8.UseVisualStyleBackColor = false;
             // 
             // frmBeepPlayer
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(674, 158);
+            this.ClientSize = new System.Drawing.Size(666, 157);
             this.Controls.Add(this.palMain);
+            this.MinimumSize = new System.Drawing.Size(450, 120);
             this.Name = "frmBeepPlayer";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "簡易電子琴";
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frmBeepPlayer_FormClosing);
             this.Load += new System.EventHandler(this.frmBeepPlayer_Load);
             this.SizeChanged += new System.EventHandler(this.frmBeepPlayer_SizeChanged);
             this.palMain.ResumeLayout(false);
