@@ -75,7 +75,6 @@ namespace BeepPlayer
                 // 2. 檢查字典裡面有沒有這個控制項的名字！(解決 KeyNotFoundException 的關鍵)
                 if (initControl.ContainsKey(ctl.Name))
                 {
-                    // 有找到，才進行位置和大小的重新計算
                     ctl.Left = (int)(initControl[ctl.Name].Left * iRatioWith);
                     ctl.Top = (int)(initControl[ctl.Name].Top * iRatioHeight);
                     ctl.Width = (int)(initControl[ctl.Name].Width * iRatioWith);
