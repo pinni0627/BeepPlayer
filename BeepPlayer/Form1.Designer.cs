@@ -31,23 +31,23 @@
             this.palMain = new System.Windows.Forms.Panel();
             this.btn1 = new System.Windows.Forms.Button();
             this.btn2 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.button7 = new System.Windows.Forms.Button();
+            this.btn3 = new System.Windows.Forms.Button();
+            this.btn4 = new System.Windows.Forms.Button();
+            this.btn5 = new System.Windows.Forms.Button();
+            this.btn6 = new System.Windows.Forms.Button();
+            this.btn7 = new System.Windows.Forms.Button();
+            this.btn8 = new System.Windows.Forms.Button();
             this.palMain.SuspendLayout();
             this.SuspendLayout();
             // 
             // palMain
             // 
-            this.palMain.Controls.Add(this.button7);
-            this.palMain.Controls.Add(this.button6);
-            this.palMain.Controls.Add(this.button5);
-            this.palMain.Controls.Add(this.button4);
-            this.palMain.Controls.Add(this.button3);
-            this.palMain.Controls.Add(this.button2);
+            this.palMain.Controls.Add(this.btn8);
+            this.palMain.Controls.Add(this.btn7);
+            this.palMain.Controls.Add(this.btn6);
+            this.palMain.Controls.Add(this.btn5);
+            this.palMain.Controls.Add(this.btn4);
+            this.palMain.Controls.Add(this.btn3);
             this.palMain.Controls.Add(this.btn2);
             this.palMain.Controls.Add(this.btn1);
             this.palMain.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -58,7 +58,6 @@
             // 
             // btn1
             // 
-            this.btn1.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btn1.AutoSize = true;
             this.btn1.Location = new System.Drawing.Point(12, 11);
             this.btn1.Name = "btn1";
@@ -66,10 +65,10 @@
             this.btn1.TabIndex = 0;
             this.btn1.Text = "Do";
             this.btn1.UseVisualStyleBackColor = true;
+            this.btn1.Click += new System.EventHandler(this.btn1_Click);
             // 
             // btn2
             // 
-            this.btn2.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btn2.AutoSize = true;
             this.btn2.Location = new System.Drawing.Point(93, 12);
             this.btn2.Name = "btn2";
@@ -78,73 +77,67 @@
             this.btn2.Text = "Re";
             this.btn2.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btn3
             // 
-            this.button2.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button2.AutoSize = true;
-            this.button2.Location = new System.Drawing.Point(174, 12);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(75, 135);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "Mi";
-            this.button2.UseVisualStyleBackColor = true;
+            this.btn3.AutoSize = true;
+            this.btn3.Location = new System.Drawing.Point(174, 12);
+            this.btn3.Name = "btn3";
+            this.btn3.Size = new System.Drawing.Size(75, 135);
+            this.btn3.TabIndex = 2;
+            this.btn3.Text = "Mi";
+            this.btn3.UseVisualStyleBackColor = true;
             // 
-            // button3
+            // btn4
             // 
-            this.button3.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button3.AutoSize = true;
-            this.button3.Location = new System.Drawing.Point(255, 12);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(75, 135);
-            this.button3.TabIndex = 3;
-            this.button3.Text = "Fa";
-            this.button3.UseVisualStyleBackColor = true;
+            this.btn4.AutoSize = true;
+            this.btn4.Location = new System.Drawing.Point(255, 12);
+            this.btn4.Name = "btn4";
+            this.btn4.Size = new System.Drawing.Size(75, 135);
+            this.btn4.TabIndex = 3;
+            this.btn4.Text = "Fa";
+            this.btn4.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btn5
             // 
-            this.button4.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button4.AutoSize = true;
-            this.button4.Location = new System.Drawing.Point(336, 12);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(75, 135);
-            this.button4.TabIndex = 4;
-            this.button4.Text = "So";
-            this.button4.UseVisualStyleBackColor = true;
+            this.btn5.AutoSize = true;
+            this.btn5.Location = new System.Drawing.Point(336, 12);
+            this.btn5.Name = "btn5";
+            this.btn5.Size = new System.Drawing.Size(75, 135);
+            this.btn5.TabIndex = 4;
+            this.btn5.Text = "Sol";
+            this.btn5.UseVisualStyleBackColor = true;
             // 
-            // button5
+            // btn6
             // 
-            this.button5.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button5.AutoSize = true;
-            this.button5.Location = new System.Drawing.Point(417, 12);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(75, 135);
-            this.button5.TabIndex = 5;
-            this.button5.Text = "Ra";
-            this.button5.UseVisualStyleBackColor = true;
+            this.btn6.AutoSize = true;
+            this.btn6.Location = new System.Drawing.Point(417, 12);
+            this.btn6.Name = "btn6";
+            this.btn6.Size = new System.Drawing.Size(75, 135);
+            this.btn6.TabIndex = 5;
+            this.btn6.Text = "La";
+            this.btn6.UseVisualStyleBackColor = true;
             // 
-            // button6
+            // btn7
             // 
-            this.button6.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button6.AutoSize = true;
-            this.button6.Location = new System.Drawing.Point(498, 12);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(75, 135);
-            this.button6.TabIndex = 6;
-            this.button6.Text = "Si";
-            this.button6.UseVisualStyleBackColor = true;
+            this.btn7.AutoSize = true;
+            this.btn7.Location = new System.Drawing.Point(498, 12);
+            this.btn7.Name = "btn7";
+            this.btn7.Size = new System.Drawing.Size(75, 135);
+            this.btn7.TabIndex = 6;
+            this.btn7.Text = "Si";
+            this.btn7.UseVisualStyleBackColor = true;
             // 
-            // button7
+            // btn8
             // 
-            this.button7.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.button7.AutoSize = true;
-            this.button7.Font = new System.Drawing.Font("新細明體", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.button7.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.button7.Location = new System.Drawing.Point(579, 12);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(75, 135);
-            this.button7.TabIndex = 7;
-            this.button7.Text = "Do";
-            this.button7.UseVisualStyleBackColor = true;
+            this.btn8.AutoSize = true;
+            this.btn8.Font = new System.Drawing.Font("新細明體", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btn8.ForeColor = System.Drawing.SystemColors.HotTrack;
+            this.btn8.Location = new System.Drawing.Point(579, 12);
+            this.btn8.Name = "btn8";
+            this.btn8.Size = new System.Drawing.Size(75, 135);
+            this.btn8.TabIndex = 7;
+            this.btn8.Text = "Do";
+            this.btn8.UseVisualStyleBackColor = true;
             // 
             // frmBeepPlayer
             // 
@@ -153,7 +146,10 @@
             this.ClientSize = new System.Drawing.Size(674, 158);
             this.Controls.Add(this.palMain);
             this.Name = "frmBeepPlayer";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "簡易電子琴";
+            this.Load += new System.EventHandler(this.frmBeepPlayer_Load);
+            this.SizeChanged += new System.EventHandler(this.frmBeepPlayer_SizeChanged);
             this.palMain.ResumeLayout(false);
             this.palMain.PerformLayout();
             this.ResumeLayout(false);
@@ -163,12 +159,12 @@
         #endregion
 
         private System.Windows.Forms.Panel palMain;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button btn8;
+        private System.Windows.Forms.Button btn7;
+        private System.Windows.Forms.Button btn6;
+        private System.Windows.Forms.Button btn5;
+        private System.Windows.Forms.Button btn4;
+        private System.Windows.Forms.Button btn3;
         private System.Windows.Forms.Button btn2;
         private System.Windows.Forms.Button btn1;
     }
